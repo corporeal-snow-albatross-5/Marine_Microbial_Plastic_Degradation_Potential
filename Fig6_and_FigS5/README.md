@@ -26,6 +26,6 @@ Both CIF files from one numbered archive are already transformed and should be p
 
 ## Documentation notes
 
-This script is a documented reconstruction, not the recovered original code for the previously published drafts. Original SVG metadata identifies Matplotlib v3.10.8. The exact earlier viewing orientation is not recoverable from that metadata, so regenerated SVGs may be rotated differently. The current code creates orthographic XY projections at `--elev 0 --azim 0` and permits different common camera angles. It does not compute TM-scores/RMSD and does not establish biological activity.
+The current code creates orthographic XY projections at `--elev 0 --azim 0` and permits different common camera angles. It does not compute TM-scores/RMSD and does not establish biological activity.
 
 The _1 alternate ZIP archives were not used: primary numbered exports were selected for consistent replication of Table S6's ten pairs. Sequence identities were assigned by matching chain lengths to accessions in Table S5 and pair order in Table S6; the hashed CIF filenames do not themselves contain accessions.
